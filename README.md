@@ -22,6 +22,15 @@ A cricket practice briefing app that finds the cleanest ground and the best time
 
 ---
 
+<p align="center">
+  <img src="docs/screenshots/briefing.png" alt="Briefing view" width="49%">
+  <img src="docs/screenshots/grounds.png" alt="Grounds ranked by air" width="49%">
+  <img src="docs/screenshots/map.png" alt="Map view" width="49%">
+  <img src="docs/screenshots/trends.png" alt="Trends view" width="49%">
+</p>
+
+<p align="center"><sub>Briefing, Grounds, Map and Trends, running on the bundled sample data.</sub></p>
+
 ## 📖 The Short Story
 
 > Cricket practice is held outdoors. Poor air can harm players.
