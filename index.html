@@ -1,72 +1,121 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clear Air Window · Kavin J S</title>
-<meta name="description" content="Picks the cricket ground and practice time with the cleanest air. Team hackathon project.">
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;500;700&display=swap">
-<style>/* Hallmark · shape: Field guide · genre: editorial · theme: Hedgerow (by request) · redesign: full
- * hero: Split · nav: single link · footer: left column · imagery: none · signature: the 24 hour practice window clock · hedgerow: hedge
- * axes: dark/high-contrast-serif/chromatic-green · posture: drenched · contrast: pass · fold: pass · copy: verbatim · v2.0.0 */
-/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, dark list pages look alike; led with the project clock and one cream band */
-/* Hallmark · dropped "arrow glyphs and the decorative status dot and bezel · 63 names them" */
-@import url("./tokens.css");
-@import url("./base.css");
-.wrap{padding-block:var(--section-gap-s)}
-.row{display:flex;flex-wrap:wrap;gap:var(--space-sm);margin-top:var(--space-lg)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;white-space:nowrap;text-decoration:none;cursor:pointer}
-.btn:active{transform:translateY(1px)}
-.lead{margin-top:var(--space-lg);max-width:34ch}
-h2{margin-bottom:var(--space-2xl)}
-pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:500 var(--text-sm)/1.7 var(--font-outlier);padding:var(--space-lg);width:100%}
-code{font-family:var(--font-outlier);font-size:.9em}
-.note{max-width:65ch;margin-top:var(--space-lg)}
-ul{list-style:none;margin:0;padding:0}
-.bar{display:flex;justify-content:flex-end;padding-block:var(--space-md)}
-.bar a{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
-h1,h2,h3{line-height:1.08;font-synthesis:none}
-header .hero{display:grid;align-content:center;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:var(--gap-columns);align-items:center;min-height:min(calc(100svh - 76px),56rem);padding-bottom:var(--space-2xl)}
-h1{white-space:nowrap;width:max-content;font-size:clamp(2.25rem,5.4vw,5rem)!important}
-.hero>*{min-width:0}.lead,.note{color:var(--color-ink-2)}
-figure{margin:0}
-.art{width:100%;height:auto;max-height:68svh;fill:none;stroke:currentColor;stroke-width:1.2}
-.art text{fill:currentColor;stroke:none;font:500 var(--text-md) var(--font-body)}
-figcaption{text-align:center;color:var(--color-muted);font-size:var(--text-sm);font-weight:500;margin-top:var(--space-md)}
-.btn{border:1.5px solid var(--color-accent);border-radius:var(--radius-pill);padding:0 var(--space-lg);font-weight:700;font-size:var(--text-sm);color:var(--color-accent)}
-.btn:hover{background:var(--color-paper-3)}
-.btn--primary{background:var(--color-accent);color:var(--color-accent-ink)}
-.btn--primary:hover{background:var(--color-accent-2)}
-.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--gap-columns)}
-.split h2{margin:0}
-.split .lead{margin:0;font:400 var(--text-2xl)/1.3 var(--font-display);color:var(--color-ink)}
-.band{background:var(--color-paper-2);color:var(--color-ink)}
-.index{border-top:1.5px solid var(--color-accent)}
-.index li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:var(--space-xs) var(--gap-columns);align-items:baseline;padding-block:var(--space-lg);border-bottom:1px solid var(--color-rule)}
-.term{font:400 var(--text-2xl)/1.2 var(--font-display)}
-.cream{background:var(--color-ink);color:var(--color-paper);--color-rule:color-mix(in oklab,var(--color-paper) 22%,var(--color-ink));--color-focus:var(--color-paper)}
-.cream .index{border-top-color:var(--color-accent-deep)}
-.cream .note{color:var(--color-paper)}
-pre{background:var(--color-paper-3);color:var(--color-ink)}
-footer{border-top:1px solid var(--color-muted)}
-footer h2{margin-bottom:0}
-footer .note{color:var(--color-muted);font-size:var(--text-sm)}
-@media(max-width:60rem){header .hero,.split,.index li{grid-template-columns:minmax(0,1fr)}header .hero{min-height:0}}
-</style>
-</head>
-<body>
-<header id="top"><nav class="container bar"><a href="https://github.com/Kavin-JS/Clear-Air-Window">GitHub</a></nav><div class="container hero"><div><h1 data-fit>Clear Air Window</h1><p class="lead">Which cricket ground, and when? It estimates the air at each ground from nearby stations. Built by a team for Winter Hacks 2026 (WeMakeDevs × AWS Builder Center).</p><div class="row"><a class="btn btn--primary" href="demo/">Open demo (sample data)</a><a class="btn" href="https://github.com/Kavin-JS/Clear-Air-Window">Source</a></div></div><figure><svg class="art diagram" viewBox="215 5 330 330" role="img" aria-label="A 24 hour clock with a practice window marked in red"><circle cx="380" cy="170" r="160"/><path d="M380.0 42.0L380.0 22.0"/><path d="M413.1 46.4L418.3 27.0"/><path d="M444.0 59.1L454.0 41.8"/><path d="M470.5 79.5L484.7 65.3"/><path d="M490.9 106.0L508.2 96.0"/><path d="M503.6 136.9L523.0 131.7"/><path d="M508.0 170.0L528.0 170.0"/><path d="M503.6 203.1L523.0 208.3"/><path d="M490.9 234.0L508.2 244.0"/><path d="M470.5 260.5L484.7 274.7"/><path d="M444.0 280.9L454.0 298.2"/><path d="M413.1 293.6L418.3 313.0"/><path d="M380.0 298.0L380.0 318.0"/><path d="M346.9 293.6L341.7 313.0"/><path d="M316.0 280.9L306.0 298.2"/><path d="M289.5 260.5L275.3 274.7"/><path d="M269.1 234.0L251.8 244.0"/><path d="M256.4 203.1L237.0 208.3"/><path d="M252.0 170.0L232.0 170.0"/><path d="M256.4 136.9L237.0 131.7"/><path d="M269.1 106.0L251.8 96.0"/><path d="M289.5 79.5L275.3 65.3"/><path d="M316.0 59.1L306.0 41.8"/><path d="M346.9 46.4L341.7 27.0"/><path d="M492.0 170.0A112 112 0 0 1 459.2 249.2" stroke="var(--color-accent)" stroke-width="22"/><text x="380" y="165" text-anchor="middle">PRACTICE</text><text x="380" y="190" text-anchor="middle">WINDOW</text></svg><figcaption>Team hackathon project · fork</figcaption></figure></div></header>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clear Air Window · Kavin J S</title><meta name="description" content="Picks the cricket ground and practice time with the cleanest air. Team hackathon project."><link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Public+Sans:wght@400;600;700&display=swap">
+<style>
+:root{--green:#17703a;--board:#101512;--white:#fffdf3;--yellow:#ffd23c;--ball:#b3172f;--d:"Big Shoulders Display","Oswald",Impact,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{background:var(--white);color:var(--board);font:400 21px/1.5 "Public Sans",system-ui,sans-serif}
+img{max-width:100%;height:auto;display:block}svg{display:block}
+.wrap{max-width:1320px;margin:auto;padding:0 clamp(20px,4vw,48px)}
+h1,h2{font-family:var(--d);font-weight:900;text-transform:uppercase}
+h2{font-size:clamp(58px,8.5vw,128px);line-height:.92;text-wrap:balance}
+a{color:inherit}a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:4px solid var(--ball);outline-offset:3px}
+header a:focus-visible,.board :focus-visible{outline-color:var(--yellow)}
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;min-height:60px;padding:0 28px;font-weight:700;text-decoration:none;border:3px solid currentColor;transition:transform .15s}
+.btn:hover{transform:translateY(-3px)}.btn.fill{background:var(--yellow);border-color:var(--yellow);color:var(--board)}
+header{background:var(--green);color:var(--white);min-height:100svh;display:grid;align-items:center;padding:40px 0}
+header .wrap{width:100%;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px;align-items:center}
+h1{font-size:clamp(88px,12vw,188px);line-height:.87}h1 span{display:block;white-space:nowrap}
+header p{margin-top:28px;font-size:clamp(21px,1.8vw,26px);max-width:28ch}
+.field{width:100%;max-height:92svh;font-family:var(--d);font-weight:900}
+.field .hr text{fill:var(--white);font-size:44px;text-anchor:middle}.field .aqi{font-size:230px;text-anchor:middle;fill:var(--board)}.field .cat{font-size:54px;text-anchor:middle;fill:var(--board)}
+.field .win text{font-size:46px;fill:var(--yellow);text-anchor:middle}
+.wedge{transform-origin:500px 500px;animation:sweep 1.4s cubic-bezier(.2,.8,.2,1) both}@keyframes sweep{from{transform:rotate(-90deg)}}
+section{padding:clamp(72px,9vw,140px) 0}
+.board{background:var(--board);color:var(--white)}
+.board .lead{margin-top:18px;max-width:52ch}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:48px}
+.tabs button{font:600 20px/1.3 "Public Sans",sans-serif;display:flex;flex-direction:column;justify-content:space-between;gap:12px;text-align:left;padding:18px;background:none;color:var(--white);border:3px solid #56635b;cursor:pointer}
+.tabs b{font:900 72px/1 var(--d);color:var(--yellow)}
+.tabs button[aria-pressed=true]{background:var(--yellow);border-color:var(--yellow);color:var(--board)}.tabs button[aria-pressed=true] b{color:var(--board)}
+.plates{display:grid;grid-template-columns:1fr 1.7fr 1fr 1fr;gap:12px;margin-top:12px}
+.plates div{border:3px solid #56635b;padding:18px 18px 10px;min-width:0}
+.plates b{display:block;font:900 clamp(60px,7vw,112px)/1 var(--d);background:var(--white);color:var(--board);text-align:center;padding:10px 4px;margin-top:10px;white-space:nowrap}
+.plates b.flip{animation:flip .35s ease-out}@keyframes flip{from{transform:scaleY(.05)}}
+.small{font-size:18px;margin-top:20px;color:#c5d0c9;max-width:70ch}
+.map{background:var(--ball);color:var(--white)}
+.map .cols{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:40px;margin-top:44px}
+#map{width:100%;background:#17703a;touch-action:none;cursor:crosshair}
+.link{stroke:var(--white);stroke-width:2.5;opacity:.8}.stn{fill:var(--yellow);stroke:var(--board);stroke-width:3}
+#ground{cursor:grab}#map text{fill:var(--white);font:700 24px var(--d)}@media(max-width:900px){#map text{font-size:40px}}
+.read b{display:block;font:900 clamp(130px,17vw,240px)/.85 var(--d)}#ecat{display:block;font:900 52px/1 var(--d);text-transform:uppercase}
+.read ul{list-style:none;margin-top:28px}.read li span{line-height:1.35}.read li{display:grid;grid-template-columns:1fr auto;gap:0 12px;padding:10px 0;border-top:2px solid #ffffff55;font-size:19px}
+.read i{grid-column:1/-1;height:10px;background:var(--yellow);margin-top:6px;width:0}
+.map .small{color:var(--white)}
+.shots .big{margin-top:48px;border:10px solid var(--board)}
+.shots .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}.shots .three img{border:6px solid var(--board)}
+.how{background:var(--yellow)}
+.how ol{list-style:none;margin-top:40px}.how li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,7fr);gap:24px;align-items:center;border-top:4px solid var(--board);padding:28px 0}
+.how li b{font:900 clamp(52px,7vw,104px)/1 var(--d);text-transform:uppercase}.how li p{font-size:clamp(21px,2vw,28px);max-width:40ch}
+.team{background:var(--green);color:var(--white)}.team .names{font:900 clamp(38px,5vw,76px)/1.05 var(--d);margin:36px 0;text-transform:uppercase}.team p{max-width:60ch}
+pre{background:var(--board);color:var(--white);padding:28px;font:400 19px/1.7 ui-monospace,monospace;white-space:pre-wrap;margin-top:28px;max-width:640px}
+footer{background:var(--board);color:var(--white);padding:64px 0}
+@media(max-width:900px){header .wrap,.map .cols,.how li{grid-template-columns:minmax(0,1fr)}.tabs,.plates{grid-template-columns:repeat(2,minmax(0,1fr))}.shots .three{grid-template-columns:1fr}h1{font-size:clamp(88px,26vw,180px)}.field .hr text{font-size:56px}.field .win text{font-size:60px}}
+@media(max-width:480px){.plates{grid-template-columns:1fr}.tabs button{padding:12px;font-size:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><div class="wrap"><div><h1><span>Clear</span> <span>Air</span> <span>Window</span></h1>
+<p>Which cricket ground, and when? It estimates the air at each ground from nearby stations. Built by a team for Winter Hacks 2026 (WeMakeDevs × AWS Builder Center).</p>
+<div class="actions"><a class="btn fill" href="demo/">Open demo (sample data)</a><a class="btn" href="https://github.com/Kavin-JS/Clear-Air-Window">Source</a></div></div>
+<svg class="field" viewBox="0 0 1000 1000" role="img" aria-label="A cricket ground drawn as a 24 hour clock. The practice window, 06:00 to 07:00, is marked. Estimated AQI 82 in the sample data.">
+<circle cx="500" cy="500" r="496" fill="#2f9350"/><circle cx="500" cy="500" r="480" fill="none" stroke="#fffdf3" stroke-width="10"/>
+<circle cx="500" cy="500" r="330" fill="none" stroke="#fffdf3" stroke-width="5" stroke-dasharray="4 22" stroke-linecap="round"/>
+<path class="wedge" d="M500 500L980.0 500.0A480 480 0 0 1 963.6 624.2Z" fill="#ffd23c"/>
+<g stroke="#fffdf3" stroke-width="7"><path d="M500.0 68.0L500.0 22.0"/><path d="M611.8 82.7L619.6 53.7"/><path d="M716.0 125.9L731.0 99.9"/><path d="M805.5 194.5L826.7 173.3"/><path d="M874.1 284.0L900.1 269.0"/><path d="M917.3 388.2L946.3 380.4"/><path d="M932.0 500.0L978.0 500.0"/><path d="M917.3 611.8L946.3 619.6"/><path d="M874.1 716.0L900.1 731.0"/><path d="M805.5 805.5L826.7 826.7"/><path d="M716.0 874.1L731.0 900.1"/><path d="M611.8 917.3L619.6 946.3"/><path d="M500.0 932.0L500.0 978.0"/><path d="M388.2 917.3L380.4 946.3"/><path d="M284.0 874.1L269.0 900.1"/><path d="M194.5 805.5L173.3 826.7"/><path d="M125.9 716.0L99.9 731.0"/><path d="M82.7 611.8L53.7 619.6"/><path d="M68.0 500.0L22.0 500.0"/><path d="M82.7 388.2L53.7 380.4"/><path d="M125.9 284.0L99.9 269.0"/><path d="M194.5 194.5L173.3 173.3"/><path d="M284.0 125.9L269.0 99.9"/><path d="M388.2 82.7L380.4 53.7"/></g><g class="hr"><text x="500.0" y="108.0" dy=".35em">00</text><text x="777.2" y="222.8" dy=".35em">03</text><text x="777.2" y="777.2" dy=".35em">09</text><text x="500.0" y="892.0" dy=".35em">12</text><text x="222.8" y="777.2" dy=".35em">15</text><text x="108.0" y="500.0" dy=".35em">18</text><text x="222.8" y="222.8" dy=".35em">21</text></g>
+<rect x="368" y="300" width="264" height="400" rx="14" fill="#e4c98f"/>
+<g stroke="#fffdf3" stroke-width="6" fill="none"><path d="M368 345H632M368 655H632"/></g>
+<text class="aqi" x="500" y="552">82</text><text class="cat" x="500" y="622">Satisfactory</text>
+<g class="win"><text x="500" y="775">Window 06:00 to 07:00</text></g></svg></div></header>
 <main>
-<section class="band"><div class="container wrap split"><h2>Who made it</h2><div><p class="lead">This repo is my fork of the team repository.</p><p class="note">Team: Dhaksin Kaarthick, Kavin J S, Lohith Krishnan, Jyothirmai Cheedella. In the original history the frontend commits are under my account, and the AWS backend and recommendation engine commits are by Siddharth-Sasikumar. In my fork I redesigned the web app as a match-day scorebook.</p><div class="row"><a class="btn btn--primary" href="https://github.com/Dhaksin-Kaarthick/clear-air-window">Original repository</a></div></div></div></section>
-<section class=""><div class="container wrap"><h2>What it does</h2><ul class="index"><li><span class="term">Briefing</span><span>The top ground, the best practice window and a 24-hour air clock.</span></li><li><span class="term">Grounds</span><span>Every ground ranked by estimated AQI, with confidence and stale-data notes.</span></li><li><span class="term">Map and trends</span><span>An SVG map of grounds and stations, and AQI trend lines per station.</span></li><li><span class="term">Method</span><span>The evidence behind the answer. With no usable station it says Insufficient data instead of inventing a number.</span></li></ul></div></section>
-<section class="cream"><div class="container wrap"><h2>How it works</h2><ul class="index"><li><span class="term">Collect</span><span>A Lambda on an EventBridge schedule reads OpenAQ v3 and writes to DynamoDB without duplicates.</span></li><li><span class="term">Estimate</span><span>Stations within 25 km, readings up to 180 minutes old, weighted by inverse squared distance and freshness, on the Indian CPCB scale.</span></li><li><span class="term">Check</span><span>A confidence score that drops for one station, stale readings or stations that disagree.</span></li><li><span class="term">Serve</span><span>API Gateway and Lambda, deployed with AWS SAM. The web app is React and TypeScript.</span></li></ul><p class="note">The repo has 31 backend unit tests. The demo here is not connected to a backend. This is decision support, not medical advice.</p></div></section>
-<section class=""><div class="container wrap"><h2>Run it</h2><p class="note">With no API address set, the app runs on bundled sample data.</p><pre tabindex="0">cd frontend
+<section class="board"><div class="wrap"><h2>Which ground?</h2><p class="lead">Every ground is ranked by estimated AQI. Pick one to put it on the scoreboard. These are the bundled sample data, not live readings.</p>
+<div class="tabs" role="group" aria-label="Ground"><button type="button" data-g="0" aria-pressed="true"><span>Main Campus Oval</span><b>82</b></button><button type="button" data-g="1" aria-pressed="false"><span>West City Practice Ground</span><b>106</b></button><button type="button" data-g="2" aria-pressed="false"><span>East City Cricket Ground</span><b>128</b></button><button type="button" data-g="3" aria-pressed="false"><span>South Ridge Ground</span><b>–</b></button></div>
+<div class="plates" aria-live="polite"><div>Estimated AQI<b id="p0">82</b></div><div>Practice window<b id="p1">06–07</b></div><div>Confidence out of 100<b id="p2">65</b></div><div>Stations used<b id="p3">5</b></div></div>
+<p class="small" id="pnote">Satisfactory. Nearest station 0.35 km.</p></div></section>
+<section class="map"><div class="wrap"><h2>Move the ground</h2><p style="margin-top:18px;max-width:52ch">Closer and fresher stations count for more. Drag the white target, or focus it and use the arrow keys, and the estimate is worked out again.</p>
+<div class="cols"><div><svg id="map" viewBox="0 0 1000 717" aria-label="Map of the sample stations with a movable ground"><rect x="0" width="100" height="717" fill="#1f8043"/><rect x="200" width="100" height="717" fill="#1f8043"/><rect x="400" width="100" height="717" fill="#1f8043"/><rect x="600" width="100" height="717" fill="#1f8043"/><rect x="800" width="100" height="717" fill="#1f8043"/><circle cx="722.2" cy="113.9" r="20" fill="none" stroke="#fffdf3" stroke-width="3" stroke-dasharray="6 6"/><circle cx="518.5" cy="63.3" r="20" fill="none" stroke="#fffdf3" stroke-width="3" stroke-dasharray="6 6"/><circle cx="925.9" cy="189.8" r="20" fill="none" stroke="#fffdf3" stroke-width="3" stroke-dasharray="6 6"/><circle cx="55.6" cy="674.8" r="20" fill="none" stroke="#fffdf3" stroke-width="3" stroke-dasharray="6 6"/><text x="722.2" y="61.900000000000006" text-anchor="middle">Main Campus Oval</text><text x="518.5" y="29.299999999999997" text-anchor="middle">West City Practice Ground</text><text x="970.9" y="244.8" text-anchor="end">East City Cricket Ground</text><text x="33.6" y="640.8" text-anchor="start">South Ridge Ground</text><path class="link" data-i="0" d="M722.2 113.9L724.1 107.5"/><path class="link" data-i="1" d="M722.2 113.9L709.3 122.3"/><path class="link" data-i="2" d="M722.2 113.9L744.4 135.0"/><path class="link" data-i="3" d="M722.2 113.9L444.4 316.3"/><path class="link" data-i="4" d="M722.2 113.9L700.9 104.4"/><circle class="stn" cx="724.1" cy="107.5" r="13"/><circle class="stn" cx="709.3" cy="122.3" r="13"/><circle class="stn" cx="744.4" cy="135.0" r="13"/><circle class="stn" cx="444.4" cy="316.3" r="13"/><circle class="stn" cx="700.9" cy="104.4" r="13"/><g id="ground" tabindex="0" role="button" aria-label="Movable ground. Use the arrow keys to move it." transform="translate(722.2 113.9)"><circle r="474" fill="none" stroke="#ffd23c" stroke-width="3" stroke-dasharray="2 12" pointer-events="none"/><circle r="60" fill="transparent"/><circle r="38" fill="none" stroke="#fffdf3" stroke-width="10"/><path d="M0 -58V-30M0 58V30M-58 0H-30M58 0H30" stroke="#fffdf3" stroke-width="6"/></g></svg>
+<p class="small">Yellow dots are the five sample stations. Dashed rings are the four sample grounds, and the dotted circle is the 25 km limit. Positions are plotted from latitude and longitude, without map tiles.</p></div>
+<div class="read"><div aria-live="polite"><b id="est">82</b><span id="ecat">Satisfactory</span></div><ul><li><span>Rajendra Nagar, AQI 63, 8 min old</span><em></em><i></i></li><li><span>Patel Nagar, AQI 75, 12 min old</span><em></em><i></i></li><li><span>Karol Bagh, AQI 221, 10 min old</span><em></em><i></i></li><li><span>Dwarka Sector 8, AQI 86, 25 min old</span><em></em><i></i></li><li><span>Pusa Road, AQI 90, 110 min old</span><em></em><i></i></li></ul></div></div>
+<p class="small">This is a short version of the engine's estimate in your browser: stations within 25 km, readings up to 180 minutes old, weighted by inverse squared distance and freshness. Confidence scoring is left out here.</p></div></section>
+<section class="shots"><div class="wrap"><h2>The app</h2><p style="margin-top:18px;max-width:58ch">A briefing with the top ground, the best window and a 24-hour air clock. Screens below run on the bundled sample data.</p>
+<img class="big" src="img/briefing.png" width="1440" height="900" alt="Briefing view: Main Campus Oval is the cleanest ground, AQI 82" loading="lazy">
+<div class="three"><img src="img/grounds.png" alt="Grounds ranked by estimated AQI" loading="lazy"><img src="img/map.png" alt="Map of grounds and stations" loading="lazy"><img src="img/trends.png" alt="AQI trend lines per station" loading="lazy"></div>
+<p style="margin-top:28px;max-width:64ch">Grounds come with confidence and stale-data notes. The Method view shows the evidence behind the answer. With no usable station it says Insufficient data instead of inventing a number.</p></div></section>
+<section class="how"><div class="wrap"><h2>How it works</h2><ol>
+<li><b>Collect</b><p>A Lambda on an EventBridge schedule reads OpenAQ v3 and writes to DynamoDB without duplicates.</p></li>
+<li><b>Estimate</b><p>Stations within 25 km, readings up to 180 minutes old, weighted by inverse squared distance and freshness, on the Indian CPCB scale.</p></li>
+<li><b>Check</b><p>A confidence score that drops for one station, stale readings or stations that disagree.</p></li>
+<li><b>Serve</b><p>API Gateway and Lambda, deployed with AWS SAM. The web app is React and TypeScript.</p></li></ol>
+<p style="max-width:60ch">The repo has 31 backend unit tests. The demo here is not connected to a backend. This is decision support, not medical advice.</p></div></section>
+<section class="team"><div class="wrap"><h2>The team</h2><p class="names">Dhaksin Kaarthick, Kavin J S, Lohith Krishnan, Jyothirmai Cheedella</p>
+<p>This repo is my fork of the team repository. In the original history the frontend commits are under my account, and the AWS backend and recommendation engine commits are by Siddharth-Sasikumar. In my fork I redesigned the web app as a match-day scorebook.</p>
+<div class="actions"><a class="btn" href="https://github.com/Dhaksin-Kaarthick/clear-air-window">Original repository</a></div></div></section>
+<section><div class="wrap"><h2>Run it</h2><p style="margin-top:18px">With no API address set, the app runs on bundled sample data.</p><pre tabindex="0">cd frontend
 npm install
-npm run dev</pre><div class="row"><a class="btn btn--primary" href="demo/">Open the demo</a></div></div></section>
-<footer><div class="container wrap"><h2>Source</h2><div class="row"><a class="btn btn--primary" href="https://github.com/Kavin-JS/Clear-Air-Window">Code on GitHub</a><a class="btn" href="https://kavinjs.me">kavinjs.me</a><a class="btn" href="#top">Back to top</a></div><p class="note">Built by Kavin J S</p></div></footer>
+npm run dev</pre></div></section>
 </main>
-<script>function fit(){document.querySelectorAll('[data-fit]').forEach(el=>{el.style.fontSize='100px';const s=getComputedStyle(el.parentElement),room=el.parentElement.clientWidth-parseFloat(s.paddingLeft)-parseFloat(s.paddingRight);el.style.fontSize=Math.min(100*room/el.offsetWidth,innerHeight*.28)+'px'})}
-document.fonts.ready.then(fit);addEventListener('resize',fit);fit();</script>
-</body>
-</html>
+<footer><div class="wrap"><p>Built by Kavin J S, in a team of four.</p><div class="actions"><a class="btn fill" href="demo/">Open the demo</a><a class="btn" href="https://github.com/Kavin-JS/Clear-Air-Window">Code on GitHub</a><a class="btn" href="https://kavinjs.me">kavinjs.me</a></div></div></footer>
+<script>
+const G=[["Main Campus Oval", 28.686, 77.21, 82, 65, "06:00 to 07:00", 5, "0.35"], ["West City Practice Ground", 28.71, 77.1, 106, 60, "None", 5, "9.85"], ["East City Cricket Ground", 28.65, 77.32, 128, 59, "None", 4, "9.99"], ["South Ridge Ground", 28.42, 76.85, null, 0, "None", 0, null]],S=[["Rajendra Nagar", 28.689, 77.211, 63, 8], ["Patel Nagar", 28.682, 77.203, 75, 12], ["Karol Bagh", 28.676, 77.222, 221, 10], ["Dwarka Sector 8", 28.59, 77.06, 86, 25], ["Pusa Road", 28.6905, 77.1985, 90, 110]],$=id=>document.getElementById(id);
+const cat=a=>a==null?'Insufficient data':a<=50?'Good':a<=100?'Satisfactory':a<=200?'Moderate':'Poor';
+function estimate(lat,lon){const r=Math.PI/180;
+const w=S.map(s=>{const a=Math.sin((s[1]-lat)*r/2)**2+Math.cos(lat*r)*Math.cos(s[1]*r)*Math.sin((s[2]-lon)*r/2)**2,d=12742*Math.asin(Math.sqrt(a));return d<=25&&s[4]<=180?Math.exp(-s[4]/60)/(d+.5)**2:0});
+const t=w.reduce((a,b)=>a+b,0);return {aqi:t?Math.round(w.reduce((a,x,i)=>a+x*S[i][3],0)/t):null,share:w.map(x=>t?x/t:0)}}
+console.assert(estimate(28.686,77.21).aqi===82&&estimate(28.42,76.85).aqi===null,'estimate differs from sample data');
+let lat=28.686,lon=77.21;
+const X=l=>(l-76.82)/.54*1000,Y=l=>(28.74-l)/.34*717,clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+function move(a,o){lat=clamp(a,28.41,28.73);lon=clamp(o,76.835,77.345);const e=estimate(lat,lon);
+$('ground').setAttribute('transform',`translate(${X(lon)} ${Y(lat)})`);$('est').textContent=e.aqi??'–';$('ecat').textContent=cat(e.aqi);
+document.querySelectorAll('.link').forEach((p,i)=>{p.setAttribute('d',`M${X(lon)} ${Y(lat)}L${X(S[i][2])} ${Y(S[i][1])}`);p.style.display=e.share[i]?'':'none'});
+document.querySelectorAll('.read li').forEach((li,i)=>{li.children[1].textContent=Math.round(e.share[i]*100)+'%';li.children[2].style.width=e.share[i]*100+'%'})}
+move(lat,lon);
+const map=$('map'),at=ev=>{const p=new DOMPoint(ev.clientX,ev.clientY).matrixTransform(map.getScreenCTM().inverse());move(28.74-p.y/717*.34,76.82+p.x/1000*.54)};
+let drag=false;map.onpointerdown=ev=>{if(ev.pointerType==='touch'&&!ev.target.closest('#ground'))return;drag=true;map.setPointerCapture(ev.pointerId);at(ev)};
+map.onpointermove=ev=>drag&&at(ev);map.onpointerup=map.onpointercancel=()=>drag=false;map.onclick=at;
+$('ground').onkeydown=ev=>{const k={ArrowUp:[.01,0],ArrowDown:[-.01,0],ArrowLeft:[0,-.012],ArrowRight:[0,.012]}[ev.key];if(k){ev.preventDefault();move(lat+k[0],lon+k[1])}};
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{const g=G[b.dataset.g];
+document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+[g[3]??'–',g[5]==='None'?'None':'06–07',g[4],g[6]].forEach((v,i)=>{const el=$('p'+i);el.textContent=v;el.classList.remove('flip');void el.offsetWidth;el.classList.add('flip')});
+$('pnote').textContent=g[3]==null?'Insufficient data. No usable station within 25 km, so the ground is not ranked.':cat(g[3])+'. Nearest station '+g[7]+' km.'+(g[5]==='None'?' No suitable practice window could be confirmed.':'');move(g[1],g[2])});
+</script></body></html>
