@@ -307,30 +307,12 @@ All responses are JSON with CORS headers. Readings keep their original timestamp
 
 ## 👥 Team
 
-<table>
-<tr>
-<th>Member</th>
-<th>Role</th>
-<th>Key deliverables</th>
-</tr>
-<tr>
-<td><b>Member 1</b></td>
-<td>Backend &amp; Cloud</td>
-<td>OpenAQ collector, DynamoDB tables, API handlers, SAM template, deploy</td>
-</tr>
-<tr>
-<td><b>Member 2</b></td>
-<td>Recommendation Engine</td>
-<td>Station selection, AQI estimate, confidence scoring, practice windows</td>
-</tr>
-<tr>
-<td><b>Member 3</b></td>
-<td>Frontend &amp; Design</td>
-<td>Five views, scoreboard theme, air clock, map, charts, accessibility</td>
-</tr>
-</table>
+- Dhaksin Kaarthick
+- Kavin J S
+- Lohith Krishnan
+- Jyothirmai Cheedella
 
-> Replace the names and roles above with your real team details.
+Forked from [Dhaksin-Kaarthick/clear-air-window](https://github.com/Dhaksin-Kaarthick/clear-air-window).
 
 ---
 
